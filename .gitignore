@@ -1,0 +1,5 @@
+.env
+*.pptxkit-meta
+*.bak.pptx
+__pycache__/
+.templates/
